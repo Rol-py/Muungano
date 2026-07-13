@@ -1,0 +1,93 @@
+[
+  {
+    "id": "kb-1",
+    "category": "historia",
+    "question": "Muungano ulianzishwa lini?",
+    "keywords": ["muungano", "tarehe", "lini", "ulianzishwa", "1964"],
+    "answer": "Muungano wa Tanganyika na Zanzibar ulizinduliwa rasmi tarehe 26 Aprili 1964, baada ya Rais Julius Nyerere na Rais Abeid Karume kutia saini Hati ya Muungano."
+  },
+  {
+    "id": "kb-2",
+    "category": "historia",
+    "question": "Nani alikuwa rais wa kwanza wa Muungano?",
+    "keywords": ["rais", "kwanza", "nyerere", "kiongozi"],
+    "answer": "Julius Kambarage Nyerere alikuwa Rais wa kwanza wa Jamhuri ya Muungano wa Tanzania."
+  },
+  {
+    "id": "kb-3",
+    "category": "muungano",
+    "question": "Mambo ya Muungano ni yapi?",
+    "keywords": ["mambo", "muungano", "orodha", "yaliyoainishwa"],
+    "answer": "Mambo ya Muungano ni pamoja na: ulinzi na usalama, uhusiano wa kimataifa, uraia, sarafu, na forodha — kama ilivyoainishwa kwenye Katiba."
+  },
+  {
+    "id": "kb-4",
+    "category": "faida",
+    "question": "Ni faida gani za Muungano?",
+    "keywords": ["faida", "manufaa", "umuhimu"],
+    "answer": "Muungano unatoa nguvu ya pamoja ya ulinzi, sauti moja katika mahusiano ya kimataifa, fursa za kiuchumi za pamoja, na utambulisho imara wa kitaifa."
+  },
+  {
+    "id": "kb-5",
+    "category": "changamoto",
+    "question": "Je, Muungano una changamoto zozote?",
+    "keywords": ["changamoto", "matatizo", "migogoro"],
+    "answer": "Kama muundo wowote wa kikatiba, Muungano umekabiliwa na majadiliano kuhusu mgawanyo wa madaraka na rasilimali kati ya pande mbili — mijadala hii inaendelea kupitia njia za kikatiba na kidemokrasia."
+  },
+  {
+    "id": "kb-6",
+    "category": "muundo-wa-serikali",
+    "question": "Zanzibar ina serikali yake yenyewe?",
+    "keywords": ["zanzibar", "serikali", "smz", "uhuru wa ndani"],
+    "answer": "Ndiyo. Zanzibar ina Serikali yake ya Mapinduzi (SMZ) inayoshughulikia mambo yasiyo ya Muungano, huku Serikali ya Muungano ikishughulikia mambo ya pamoja."
+  },
+  {
+    "id": "kb-7",
+    "category": "uraia",
+    "question": "Uraia wa Tanzania unafanya kazije?",
+    "keywords": ["uraia", "raia", "utaifa"],
+    "answer": "Uraia ni mojawapo ya Mambo ya Muungano — mtu anayezaliwa Tanganyika au Zanzibar ni raia wa Jamhuri ya Muungano wa Tanzania kwa ujumla."
+  },
+  {
+    "id": "kb-8",
+    "category": "elimu",
+    "question": "Elimu inasimamiwaje chini ya Muungano?",
+    "keywords": ["elimu", "shule", "mfumo wa elimu"],
+    "answer": "Elimu si mojawapo ya Mambo ya Muungano rasmi — Tanzania Bara na Zanzibar zina mifumo yao ya elimu inayoshirikiana kwa karibu."
+  },
+  {
+    "id": "kb-9",
+    "category": "uchumi",
+    "question": "Uchumi wa Muungano unafanyaje kazi?",
+    "keywords": ["uchumi", "biashara", "fedha", "sarafu"],
+    "answer": "Sarafu na sera kuu za kiuchumi ni Mambo ya Muungano, ingawa Zanzibar ina mamlaka fulani ya kiuchumi ya ndani, kama biashara ya nje ya baadhi ya bidhaa."
+  },
+  {
+    "id": "kb-10",
+    "category": "utalii",
+    "question": "Utalii Zanzibar unahusiana vipi na Muungano?",
+    "keywords": ["utalii", "zanzibar", "watalii"],
+    "answer": "Utalii ni sekta muhimu isiyo ya Muungano inayosimamiwa na Zanzibar yenyewe, ingawa sera za kitaifa za uwekezaji huathiri sekta hii kwa ujumla."
+  },
+  {
+    "id": "kb-11",
+    "category": "utamaduni",
+    "question": "Utamaduni wa Tanzania unaonyeshaje umoja?",
+    "keywords": ["utamaduni", "lugha", "kiswahili", "umoja"],
+    "answer": "Kiswahili, kama lugha ya taifa, ni mojawapo ya alama kubwa za umoja wa kitamaduni kati ya Tanganyika na Zanzibar."
+  },
+  {
+    "id": "kb-12",
+    "category": "faq",
+    "question": "Naweza kupata vipi vyeti kwenye jukwaa hili?",
+    "keywords": ["cheti", "certificate", "kukamilisha"],
+    "answer": "Baada ya kukamilisha shughuli za kutosha za kujifunza na kupita jaribio, cheti chako kitapatikana kwenye ukurasa wa Vyeti."
+  },
+  {
+    "id": "kb-13",
+    "category": "faq",
+    "question": "Nawezaje kuongeza alama (bookmark)?",
+    "keywords": ["bookmark", "alama", "kuhifadhi"],
+    "answer": "Tafuta ikoni ya alama (bookmark) kwenye Ratiba, Picha, Video au Rasilimali, kisha ibofye kuihifadhi kwenye ukurasa wako wa Alama."
+  }
+]

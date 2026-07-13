@@ -1,0 +1,157 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   MuunganoAI — Design System Tokens (CSS variables)
+   These mirror tailwind.config.js so the same values are usable
+   in raw CSS, inline styles, and SVG (which can't read Tailwind
+   classes directly, e.g. the UnionSeam signature motif).
+   ============================================================ */
+:root {
+  /* Color — fixed brand accents (kept as hex; used directly in SVGs
+     like UnionSeam, which can't read Tailwind's opacity-aware colors) */
+  --color-union: #0a2e4d;
+  --color-union-dark: #061f38;
+  --color-zanzibar: #0e6e6b;
+  --color-kilimanjaro: #e3a83b;
+  --color-clay: #b4472a;
+
+  /* Color — theme-aware neutrals, stored as "R G B" so Tailwind's
+     opacity modifiers (text-ink/70, bg-surface/50, ...) keep working.
+     These are the ONLY tokens that change between light and dark mode;
+     see the `.dark` block below. Changing these two blocks is enough to
+     re-theme the entire app — no component file needs to change. */
+  --color-ink-rgb: 20 32 43; /* #14202B */
+  --color-ink-soft-rgb: 58 71 86; /* #3A4756 */
+  --color-muted-rgb: 139 147 160; /* #8B93A0 */
+  --color-ivory-rgb: 250 247 240; /* #FAF7F0 */
+  --color-surface-rgb: 255 255 255; /* #FFFFFF */
+
+  /* Spacing rhythm */
+  --space-section: clamp(4rem, 10vw, 8rem);
+  --container-max: 1280px;
+
+  /* Radii */
+  --radius-card: 1.25rem;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-signature: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Dark mode — toggled by adding/removing the `dark` class on <html>
+   (see src/contexts/ThemeContext.jsx). Mirrors the "on-dark" values
+   below so toggled dark mode and permanently-dark hero/footer bands
+   feel like the same design language. */
+.dark {
+  --color-ink-rgb: 244 241 234; /* #F4F1EA */
+  --color-ink-soft-rgb: 200 205 212; /* #C8CDD4 */
+  --color-muted-rgb: 183 194 207; /* #B7C2CF */
+  --color-ivory-rgb: 14 27 41; /* #0E1B29 — page background */
+  --color-surface-rgb: 22 40 58; /* #16283A — card background, one step up */
+}
+
+/* Dark surfaces (hero, footer, stat bands) always use light text on a
+   navy background, regardless of the light/dark theme toggle — this
+   scope wins over both :root and .dark because it's declared on a more
+   deeply nested element. */
+.on-dark {
+  --color-ink-rgb: 244 241 234;
+  --color-muted-rgb: 183 194 207;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animated theme switching — a broad but lightweight rule (no layout
+   properties, so it can't cause jank) that cross-fades background/text/
+   border colors when the `dark` class toggles on <html>. Scoped by
+   attribute selector so it applies to any themed surface without
+   touching individual component files. */
+body,
+[class*='bg-ivory'],
+[class*='bg-surface'],
+[class*='text-ink'],
+[class*='border-ink'] {
+  transition:
+    background-color 400ms ease,
+    color 400ms ease,
+    border-color 400ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  font-feature-settings:
+    'ss01' on,
+    'cv01' on;
+}
+
+/* Visible, on-brand focus ring for keyboard navigation (WCAG 2.4.7) */
+:focus-visible {
+  outline: 2px solid var(--color-kilimanjaro);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ============================================================
+   Component-level utility classes
+   ============================================================ */
+@layer components {
+  .glass {
+    @apply bg-white/10 backdrop-blur-glass border border-white/15;
+  }
+
+  .glass-light {
+    @apply bg-white/70 backdrop-blur-glass border border-white/40;
+  }
+
+  .container-page {
+    @apply mx-auto w-full max-w-container px-6 sm:px-8 lg:px-12;
+  }
+
+  .section-y {
+    padding-top: var(--space-section);
+    padding-bottom: var(--space-section);
+  }
+
+  .skip-link {
+    @apply absolute left-4 -top-16 z-[100] rounded bg-kilimanjaro px-4 py-2 font-body text-sm font-semibold text-union transition-all duration-400;
+  }
+  .skip-link:focus {
+    @apply top-4;
+  }
+}
+
+/* ============================================================
+   Print styles — used by the Certificate page's "Chapisha" button
+   ============================================================ */
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  #certificate-print-area,
+  #certificate-print-area * {
+    visibility: visible;
+  }
+  #certificate-print-area {
+    position: absolute;
+    inset: 0;
+    margin: 2rem auto;
+    box-shadow: none !important;
+  }
+}
