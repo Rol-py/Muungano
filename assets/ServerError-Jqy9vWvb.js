@@ -1,0 +1,1 @@
+import{j as a,P as r,aq as i}from"./index-DnaS8uRB.js";function s(){return a.jsx(r,{className:"pt-32",children:a.jsx(i,{title:"Samahani, Kitu Kimeharibika",message:"Huduma haipatikani kwa sasa. Tafadhali jaribu tena baada ya muda mfupi, au rudi kwenye ukurasa wa nyumbani.",onRetry:()=>window.location.reload()})})}export{s as default};
